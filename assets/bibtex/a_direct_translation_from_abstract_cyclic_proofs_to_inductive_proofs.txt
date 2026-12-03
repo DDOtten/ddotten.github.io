@@ -1,0 +1,9 @@
+@misc{grotenhuis2026directtranslationabstractcyclic,
+      title={A Direct Translation from Abstract Cyclic Proofs to Inductive Proofs},
+      author={Lide Grotenhuis and Daniël Otten},
+      year={2026},
+      eprint={2602.12054},
+      archivePrefix={arXiv},
+      primaryClass={cs.LO},
+      url={https://arxiv.org/abs/2602.12054},
+}

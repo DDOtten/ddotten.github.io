@@ -81,7 +81,7 @@ a {
     @include box;
     background-color: $green;
     cursor: pointer;
-    &:hover {
+    &:hover, &.copied {
         color: $gray;
         background-color: $blue;
     }
@@ -90,6 +90,10 @@ a {
 mark {
     @include box;
     background-color: $yellow;
+}
+
+a:hover mark {
+    background-color: $blue;
 }
 
 table {

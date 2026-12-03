@@ -6,30 +6,31 @@ layout: page
 
 # Preprints
 
-- **[Unravelling Abstract Cyclic Proofs into Proofs by Induction](https://arxiv.org/abs/2602.12054).** \
-  Coauthor: Lide Grotenhuis. \
-  [paper](https://arxiv.org/pdf/2602.12054){: .button} [slides](assets/slides/unravelling_abstract_cyclic_proofs_into_proofs_by_induction_slides_fics_2026.pdf){: .button} [cite](assets/bibtex/unravelling_abstract_cyclic_proofs_into_proofs_by_induction.txt){: .button} \
-  We show how proofs of any cyclic proof system can be translated to proofs by well-founded induction in an induced non-cyclic proof system.
-  Moreover, we preserve proof structure, and apply our results to (Cyclic) Heyting Arithmetic, and functions satisfying size-change termination.
-- **[Constructing (Co)inductive Types via Large Sizes](https://arxiv.org/abs/2602.18921).** \
-  Accepted at [FSCD 2026](https://fscd2026.github.io/) as <mark>best paper by junior researchers</mark>. \
-  Coauthors: Bastiaan Laarakker and Benno van den Berg. \
-  [paper](https://arxiv.org/pdf/2602.18921){: .button} [slides](assets/slides/constructing_(co)inductive_types_using_an_impredicative_universe_or_parametric_sizes.pdf){: .button} [cite](assets/bibtex/constructing_(co)inductive_types_via_large_sizes.txt){: .button} \
-  We show how parametric quantifiers over a type of large sizes/ordinals can be used to define all (co)inductive types.
-  Moreover, we show consistency of the theory using a realizability model.
+- **[A Direct Translation from Abstract Cyclic Proofs to Inductive Proofs](https://arxiv.org/abs/2602.12054).** \
+    Coauthor: Lide Grotenhuis. \
+    [paper](https://arxiv.org/pdf/2602.12054){: .button} [slides](https://hottest-seminar.github.io/hottestfiles/Otten-2026-11-19-HoTTEST.pdf){: .button} [cite](assets/bibtex/a_direct_translation_from_abstract_cyclic_proofs_to_inductive_proofs.txt){: .button} \
+    We show that any cyclic proof can be unfolded to a well-organized one, and give a constructive translation from well-organized cyclic proofs to proofs by well-founded induction in an induced inductive proof system.
+    Our setting covers trace-based cyclic proofs and size-change terminating functions, and allows inductive sorts that are not linearly ordered.
 
 # Publications
 
+- **[Constructing (Co)inductive Types via Large Sizes](https://drops.dagstuhl.de/storage/00lipics/lipics-vol378-fscd2026/LIPIcs.FSCD.2026.21/LIPIcs.FSCD.2026.21.pdf).** \
+    [LIPIcs, Volume 378, FSCD 2026](https://doi.org/10.4230/LIPIcs.FSCD.2026.21).
+    [<mark>best paper by junior researchers</mark>](https://fscd2026.github.io/awards/) \
+    Coauthors: Bastiaan Laarakker and Benno van den Berg. \
+    [paper](https://drops.dagstuhl.de/storage/00lipics/lipics-vol378-fscd2026/LIPIcs.FSCD.2026.21/LIPIcs.FSCD.2026.21.pdf){: .button} [slides](assets/slides/constructing_(co)inductive_types_using_an_impredicative_universe_or_parametric_sizes.pdf){: .button} [cite](assets/bibtex/constructing_(co)inductive_types_via_large_sizes.txt){: .button} \
+    We show how parametric quantifiers over a type of large sizes/ordinals can be used to define all (co)inductive types.
+    Moreover, we show consistency of the theory using a realizability model.
 - **[The Biequivalence of Path Categories and Axiomatic Martin-Löf Type Theories](https://drops.dagstuhl.de/storage/00lipics/lipics-vol363-csl2026/LIPIcs.CSL.2026.38/LIPIcs.CSL.2026.38.pdf).** \
     [LIPIcs, Volume 363, CSL 2026](https://doi.org/10.4230/LIPIcs.CSL.2026.38). \
     Coauthor: Matteo Spadetto. \
-    [paper](https://drops.dagstuhl.de/storage/00lipics/lipics-vol363-csl2026/LIPIcs.CSL.2026.38/LIPIcs.CSL.2026.38.pdf){: .button} [slides](assets/slides/models_for_axiomatic_type_theory_slides.pdf){: .button} [cite](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CSL.2026.38/metadata/bibtex){: .button} \
+    [paper](https://drops.dagstuhl.de/storage/00lipics/lipics-vol363-csl2026/LIPIcs.CSL.2026.38/LIPIcs.CSL.2026.38.pdf){: .button} [slides](assets/slides/models_for_axiomatic_type_theory_slides.pdf){: .button} [cite](assets/bibtex/the_biequivalence_of_path_categories_and_axiomatic_martin_loef_type_theories.txt){: .button} \
     We prove an internal language theorem: models of axiomatic \(=\)-types, and intensional \(1,\Sigma\) are biequivalent to certain path categories, while adding axiomatic \(\Pi\) yields dependent homotopy exponents.
     In addition, we prove a coherence theorem, and define a more modular notion.
 - **[Conservativity of Type Theory over Higher-order Arithmetic](https://arxiv.org/abs/2308.15288).** \
     [LIPIcs, Volume 288, CSL 2024](https://doi.org/10.4230/LIPIcs.CSL.2024.44). \
     Coauthor: Benno van den Berg. \
-    [paper](https://drops.dagstuhl.de/storage/00lipics/lipics-vol288-csl2024/LIPIcs.CSL.2024.44/LIPIcs.CSL.2024.44.pdf){: .button} [slides](assets/slides/conservativity_of_type_theory_over_higher_order_arithmetic_slides.pdf){: .button} [cite](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CSL.2024.44/metadata/bibtex){: .button} \
+    [paper](https://drops.dagstuhl.de/storage/00lipics/lipics-vol288-csl2024/LIPIcs.CSL.2024.44/LIPIcs.CSL.2024.44.pdf){: .button} [slides](assets/slides/conservativity_of_type_theory_over_higher_order_arithmetic_slides.pdf){: .button} [cite](assets/bibtex/conservativity_of_type_theory_over_higher_order_arithmetic.txt){: .button} \
     We prove conservativity of impredicative type theory over Higher-order Heyting Arithmetic.
     In detail: a proof-irrelevant interpretation satisfies exactly the same higher-order formulas, while a proof-relevant interpretation satisfies more second-order, but  the same first-order formulas.
 
@@ -43,12 +44,18 @@ layout: page
 - **[M-types and Bisimulation](https://theses.liacs.nl/pdf/2019-2020-OttenDD.pdf).** \
     BSc Thesis, *Leiden University*, 2020. \
     Supervisors: Henning Basold, Peter Bruin. \
-    [thesis](https://theses.liacs.nl/pdf/2019-2020-OttenDD.pdf){: .button} [slides](assets\slides\m_types_and_bisimulation_slides.pdf){: .button} [cite](assets\bibtex\m_types_and_bisimulation.txt){: .button} \
+    [thesis](https://theses.liacs.nl/pdf/2019-2020-OttenDD.pdf){: .button} [slides](assets/slides/m_types_and_bisimulation_slides.pdf){: .button} [cite](assets/bibtex/m_types_and_bisimulation.txt){: .button} \
     We consider 5 definitions for coinductive \(\rm M\)-types, and show how they compare.
     In particular, we state finality using bisimulations, and formalize our results in Agda.
 
 # Events
 
+- **Balaton Workshop.**
+    *Zalaegerszeg,* 16--18 December 2026.
+- **[HoTTEST Seminar](https://hottest-seminar.github.io/).**
+    *Online,* 19 November 2026. \
+    Talk: Eliminating Dependent Size-change Termination.
+    [slides](https://hottest-seminar.github.io/hottestfiles/Otten-2026-11-19-HoTTEST.pdf){: .button} [video](https://youtu.be/wCx7D8IqQgw){: .button}
 - **[AiML 2026](https://events.illc.uva.nl/aiml2026/).**
     *Amsterdam,* 29 June -- 3 July 2026. <mark>organizer</mark>
 - **Research visit [Ambrus Kaposi](https://akaposi.github.io/).**
@@ -71,7 +78,7 @@ layout: page
     *Paris,* 24--27 February 2026. \
     Talk: The Biequivalence of Path Categories and Axiomatic Martin-Löf Type Theories (Matteo Spadetto).
     [slides](assets/slides/the_biequivalence_of_path_categories_and_axiomatic_Martin_Loef_type_theories_csl_2026.pdf){: .button}
-- **[FICS 2026](https://csl2026.github.io/).**
+- **[FICS 2026](https://fics2026.github.io/).**
     *Paris,* 23--24 February 2026. \
     Talk: Unravelling Abstract Cyclic Proofs into Proofs by Induction.
     [slides](assets/slides/unravelling_abstract_cyclic_proofs_into_proofs_by_induction_slides_fics_2026.pdf){: .button}
@@ -97,7 +104,7 @@ layout: page
     *Gothenburg,* 23 August -- 29 September 2024. \
     Talk: Cyclic Type Theory (30 August, Gothenburg University). \
     Talk: Cyclic Type Theory (11 September, Proglog, Chalmers).
-- **[CiE 2024](https://events.illc.uva.nl/CiE/CiE2024/Main/).**
+- **[CiE 2024](https://events.illc.uva.nl/CiE/CiE2024/).**
     *Amsterdam,* 8--12 July 2024. <mark>organizer</mark>
 - **[CT 2024](https://www.usc.gal/regaca/ct2024/).**
     *Santiago de Compostela,* 23--29 June 2024.
@@ -123,10 +130,10 @@ layout: page
     *Ljubljana,* 1--11 August 2023.
 - **[CT 2023](https://sites.uclouvain.be/ct2023/).**
     *Louvain-la-Neuve,* 2--8 July 2023.
-- **[Dutch Logic PhD-Day 2023](https://www.verenigingvoorlogica.nl/nl/PhD-Day/).**
+- **[Dutch Logic PhD Day 2023](https://www.verenigingvoorlogica.nl/nl/PhD-Day/).**
     *Groningen,* 23 June 2023. <mark>organizer</mark>
 - **[TYPES 2023](https://types2023.webs.upv.es/).**
-    *Valentia,* 12--15 June 2023. \
+    *Valencia,* 12--15 June 2023. \
     Talk: Conservativity of Type Theory over Higher-order Arithmetic.
     [slides](assets/slides/conservativity_of_type_theory_over_higher_order_arithmetic_slides_types.pdf){: .button}
 - **[The Strength of Weak Type Theory](https://dutchcats.github.io/).**
@@ -137,7 +144,7 @@ layout: page
 - **[EuroProofNet WG6](https://europroofnet.github.io/wg6-vienna/) and [HoTT/UF](https://hott-uf.github.io/2023/).**
     *Vienna,* 22--25 April 2023.
 - **[CSL 2023](https://csl2023.mimuw.edu.pl/).**
-    *Warsaw,* 13--16 Februari 2023.
+    *Warsaw,* 13--16 February 2023.
 - **[DutchCATS](https://dutchcats.github.io/).**
     *Amsterdam*, 16 January 2023. \
     Talk: Conservativity of Type Theory over Higher-order Arithmetic. [slides](https://dutchcats.github.io/2023-01-16/Otten_20230116.pdf){: .button}
@@ -148,18 +155,18 @@ layout: page
 - **[DutchCATS](https://dutchcats.github.io/).**
     *Amsterdam,* 27 October 2021. \
     Talk: M-types and Bisimulation.
-    [slides](assets\slides\m_types_and_bisimulation_slides.pdf){: .button}
+    [slides](assets/slides/m_types_and_bisimulation_slides.pdf){: .button}
 - **[TYPES 2021](https://types21.liacs.nl/).**
     *Online,* 14--18 June 2021. \
     Talk: M-types and Bisimulation.
-    [slides](assets\slides\m_types_and_bisimulation_slides.pdf){: .button}
+    [slides](assets/slides/m_types_and_bisimulation_slides.pdf){: .button}
 
 # Research Projects
 
 | Spring 2024 | **[Sheaves, Games, and Model Completions](https://link.springer.com/book/10.1007/978-94-015-9936-8).** <br/> A reading group delving into the book by Silvio Ghilardi and Marek Zawadowski. |
-| Spring 2023 | **[Shelah’s eventual Categoricity Conjecture](https://rodrigonalmeida.github.io/projects/categoricalmodeltheoryreadinggroup.md.html).** <br/> Organisors: Rodrigo Almeida, Lingyuan Ye. <br/> This reading group, framed as a quest to understand Espindola’s proof of Shelah’s eventual categoricty conjecture, is focused on the study of categorical model theory. Topics include: categorical logic, infinitary logic, and topos-theoretic completeness theorems. |
+| Spring 2023 | **[Shelah’s eventual Categoricity Conjecture](https://rodrigonalmeida.github.io/projects/categoricalmodeltheoryreadinggroup.md.html).** <br/> Organizers: Rodrigo Almeida, Lingyuan Ye. <br/> This reading group, framed as a quest to understand Espindola’s proof of Shelah’s eventual categoricity conjecture, is focused on the study of categorical model theory. Topics include: categorical logic, infinitary logic, and topos-theoretic completeness theorems. |
 | Winter 2022 | **[What makes Logics (Un)decidable?](https://msclogic.illc.uva.nl/current-students/courses/projects/project/189/1st-Semester-2021-22-What-makes-logics-un-decidable-)** <br/> Supervisor: Balder ten Cate. <br/> A project to understand decidability results for modal logic, monadic second-order logic, the guarded fragment, and fixedpoint logic. <br/> Talk: Fixedpoint Logic, with Lide Grotenhuis. [slides](assets/slides/fixedpoint_logic_slides.pdf){: .button} |
-| Fall 2021 | **[Set Theory Student Seminar](https://sites.google.com/view/settheorystudentseminar/).** <br/> Organisor: Rodrigo Almeida. <br/> A seminar by and for master students on various set theoretic topics. <br/> Talk: Adding Classes to Set Theory: ZFC ⊆ NBG ⊆ MK. [slides](assets/slides/adding_classes_to_set_theory_slides.pdf){: .button}
+| Fall 2021 | **[Set Theory Student Seminar](https://sites.google.com/view/settheorystudentseminar/).** <br/> Organizer: Rodrigo Almeida. <br/> A seminar by and for master students on various set theoretic topics. <br/> Talk: Adding Classes to Set Theory: ZFC ⊆ NBG ⊆ MK. [slides](assets/slides/adding_classes_to_set_theory_slides.pdf){: .button} |
 | Summer 2021 | **[Formalising Effective Kan Fibrations](https://link.springer.com/book/10.1007/978-3-031-18900-5).** <br/> Supervisors: Benno van den Berg, Eric Faber. <br/> We formalised the results of a paper by Benno van den Berg and Eric Faber. This work is motivated by applications in homotopy theory and univalent type theory. |
 | Winter 2021 | **[Advanced Set Theory: Forcing and Independence Proofs](https://www.math.uni-hamburg.de/home/khomskii/forcing2021/).** <br/> Supervisor: Yurii Khomskii. <br/> We studied a proof for the independence of the continuum hypothesis in set theory: by constructing models for both ZFC + CH and ZFC + ¬CH. <br/> Talk: Forcing ¬CH, with Lide Grotenhuis. [slides](assets/slides/forcing_slides.pdf){: .button} |
 

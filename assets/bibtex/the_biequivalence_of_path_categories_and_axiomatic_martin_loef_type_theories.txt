@@ -1,0 +1,18 @@
+@InProceedings{otten_et_al:LIPIcs.CSL.2026.38,
+  author =	{Otten, Dani\"{e}l and Spadetto, Matteo},
+  title =	{{The Biequivalence of Path Categories and Axiomatic Martin-L\"{o}f Type Theories}},
+  booktitle =	{34th EACSL Annual Conference on Computer Science Logic (CSL 2026)},
+  pages =	{38:1--38:23},
+  series =	{Leibniz International Proceedings in Informatics (LIPIcs)},
+  ISBN =	{978-3-95977-411-6},
+  ISSN =	{1868-8969},
+  year =	{2026},
+  volume =	{363},
+  editor =	{Guerrini, Stefano and K\"{o}nig, Barbara},
+  publisher =	{Schloss Dagstuhl -- Leibniz-Zentrum f{\"u}r Informatik},
+  address =	{Dagstuhl, Germany},
+  URL =		{https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CSL.2026.38},
+  URN =		{urn:nbn:de:0030-drops-254633},
+  doi =		{10.4230/LIPIcs.CSL.2026.38},
+  annote =	{Keywords: Axiomatic type theory, cubical type theory, propositional equality, biequivalence, display map categories, path categories, homotopy theory, coherence}
+}

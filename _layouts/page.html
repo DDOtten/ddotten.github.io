@@ -37,7 +37,36 @@
     <section>
       {{content}}
     </section>
-    
+
+    <!-- cite buttons copy the linked BibTeX file; if that is not possible they open it -->
+    <script>
+      document.querySelectorAll('a.button[href*="bibtex/"]').forEach(function (link) {
+        var label = link.textContent;
+        var bibtex = null;
+        var timer = null;
+        link.title = 'Copy BibTeX to clipboard';
+        fetch(link.href)
+          .then(function (response) { return response.ok ? response.text() : null; })
+          .then(function (text) { if (text) bibtex = text.trim(); })
+          .catch(function () {});
+        link.addEventListener('click', function (event) {
+          if (bibtex === null || !navigator.clipboard || event.ctrlKey || event.metaKey || event.shiftKey) return;
+          event.preventDefault();
+          navigator.clipboard.writeText(bibtex).then(function () {
+            link.textContent = 'BibTeX copied';
+            link.classList.add('copied');
+            clearTimeout(timer);
+            timer = setTimeout(function () {
+              link.textContent = label;
+              link.classList.remove('copied');
+            }, 1500);
+          }, function () {
+            window.location.href = link.href;
+          });
+        });
+      });
+    </script>
+
     <script src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML" type="text/javascript"></script>
   </body>
 </html>
