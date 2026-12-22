@@ -96,6 +96,14 @@ a:hover mark {
     background-color: $blue;
 }
 
+// venue links below a paper title
+li > a:not(.button) {
+    color: white;
+    &:hover {
+        color: $blue;
+    }
+}
+
 table {
     width: 100%;
     border-collapse: collapse;
