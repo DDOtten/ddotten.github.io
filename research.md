@@ -25,7 +25,7 @@ layout: page
     [CSL 2026](https://doi.org/10.4230/LIPIcs.CSL.2026.38).
     Coauthor: Matteo Spadetto. \
     [paper](https://drops.dagstuhl.de/storage/00lipics/lipics-vol363-csl2026/LIPIcs.CSL.2026.38/LIPIcs.CSL.2026.38.pdf){: .button} [slides](assets/slides/models_for_axiomatic_type_theory_slides.pdf){: .button} [cite](assets/bibtex/the_biequivalence_of_path_categories_and_axiomatic_martin_loef_type_theories.txt){: .button} \
-    We prove an internal language theorem: models of axiomatic \(=\)-types, and intensional \(1,\Sigma\) are biequivalent to certain path categories, while adding axiomatic \(\Pi\) yields dependent homotopy exponents.
+    We prove an internal language theorem: models of axiomatic =-types, and intensional 1, Σ are biequivalent to certain path categories, while adding axiomatic Π yields dependent homotopy exponents.
     In addition, we prove a coherence theorem, and define a more modular notion.
 - **[Conservativity of Type Theory over Higher-order Arithmetic](https://arxiv.org/abs/2308.15288).** \
     [CSL 2024](https://doi.org/10.4230/LIPIcs.CSL.2024.44).
@@ -45,7 +45,7 @@ layout: page
     BSc Thesis, *Leiden University*, 2020.
     Supervisors: Henning Basold, Peter Bruin. \
     [thesis](https://theses.liacs.nl/pdf/2019-2020-OttenDD.pdf){: .button} [slides](assets/slides/m_types_and_bisimulation_slides.pdf){: .button} [cite](assets/bibtex/m_types_and_bisimulation.txt){: .button} \
-    We consider 5 definitions for coinductive \(\rm M\)-types, and show how they compare.
+    We consider 5 definitions for coinductive M-types, and show how they compare.
     In particular, we state finality using bisimulations, and formalize our results in Agda.
 
 # Events
