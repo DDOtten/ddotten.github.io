@@ -18,8 +18,8 @@ layout: page
 - **[Constructing (Co)inductive Types via Large Sizes](https://drops.dagstuhl.de/storage/00lipics/lipics-vol378-fscd2026/LIPIcs.FSCD.2026.21/LIPIcs.FSCD.2026.21.pdf).** \
     [FSCD 2026](https://doi.org/10.4230/LIPIcs.FSCD.2026.21).
     Coauthors: Bastiaan Laarakker and Benno van den Berg. \
+    [paper](https://drops.dagstuhl.de/storage/00lipics/lipics-vol378-fscd2026/LIPIcs.FSCD.2026.21/LIPIcs.FSCD.2026.21.pdf){: .button} [slides](assets/slides/constructing_(co)inductive_types_using_an_impredicative_universe_or_parametric_sizes.pdf){: .button} [cite](assets/bibtex/constructing_(co)inductive_types_via_large_sizes.txt){: .button}    
     [<mark>best paper by junior researchers</mark>](https://fscd2026.github.io/awards/) \
-    [paper](https://drops.dagstuhl.de/storage/00lipics/lipics-vol378-fscd2026/LIPIcs.FSCD.2026.21/LIPIcs.FSCD.2026.21.pdf){: .button} [slides](assets/slides/constructing_(co)inductive_types_using_an_impredicative_universe_or_parametric_sizes.pdf){: .button} [cite](assets/bibtex/constructing_(co)inductive_types_via_large_sizes.txt){: .button} \
     We show how parametric quantifiers over a type of large sizes/ordinals can be used to define all (co)inductive types.
     Moreover, we show consistency of the theory using a realizability model.
 - **[The Biequivalence of Path Categories and Axiomatic Martin-Löf Type Theories](https://drops.dagstuhl.de/storage/00lipics/lipics-vol363-csl2026/LIPIcs.CSL.2026.38/LIPIcs.CSL.2026.38.pdf).** \
