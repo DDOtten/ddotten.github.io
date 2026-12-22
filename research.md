@@ -7,6 +7,7 @@ layout: page
 # Preprints
 
 - **[A Direct Translation from Abstract Cyclic Proofs to Inductive Proofs](https://arxiv.org/abs/2602.12054).** \
+    Accepted at [FoSSaCS 2027](https://etaps.org/2027/conferences/fossacs/).
     Coauthor: Lide Grotenhuis. \
     [paper](https://arxiv.org/pdf/2602.12054){: .button} [slides](https://hottest-seminar.github.io/hottestfiles/Otten-2026-11-19-HoTTEST.pdf){: .button} [cite](assets/bibtex/a_direct_translation_from_abstract_cyclic_proofs_to_inductive_proofs.txt){: .button} \
     We show that any cyclic proof can be unfolded to a well-organized one, and give a constructive translation from well-organized cyclic proofs to proofs by well-founded induction in an induced inductive proof system.
@@ -15,20 +16,20 @@ layout: page
 # Publications
 
 - **[Constructing (Co)inductive Types via Large Sizes](https://drops.dagstuhl.de/storage/00lipics/lipics-vol378-fscd2026/LIPIcs.FSCD.2026.21/LIPIcs.FSCD.2026.21.pdf).** \
-    [LIPIcs, Volume 378, FSCD 2026](https://doi.org/10.4230/LIPIcs.FSCD.2026.21).
-    [<mark>best paper by junior researchers</mark>](https://fscd2026.github.io/awards/) \
+    [FSCD 2026](https://doi.org/10.4230/LIPIcs.FSCD.2026.21).
     Coauthors: Bastiaan Laarakker and Benno van den Berg. \
+    [<mark>best paper by junior researchers</mark>](https://fscd2026.github.io/awards/) \
     [paper](https://drops.dagstuhl.de/storage/00lipics/lipics-vol378-fscd2026/LIPIcs.FSCD.2026.21/LIPIcs.FSCD.2026.21.pdf){: .button} [slides](assets/slides/constructing_(co)inductive_types_using_an_impredicative_universe_or_parametric_sizes.pdf){: .button} [cite](assets/bibtex/constructing_(co)inductive_types_via_large_sizes.txt){: .button} \
     We show how parametric quantifiers over a type of large sizes/ordinals can be used to define all (co)inductive types.
     Moreover, we show consistency of the theory using a realizability model.
 - **[The Biequivalence of Path Categories and Axiomatic Martin-Löf Type Theories](https://drops.dagstuhl.de/storage/00lipics/lipics-vol363-csl2026/LIPIcs.CSL.2026.38/LIPIcs.CSL.2026.38.pdf).** \
-    [LIPIcs, Volume 363, CSL 2026](https://doi.org/10.4230/LIPIcs.CSL.2026.38). \
+    [CSL 2026](https://doi.org/10.4230/LIPIcs.CSL.2026.38).
     Coauthor: Matteo Spadetto. \
     [paper](https://drops.dagstuhl.de/storage/00lipics/lipics-vol363-csl2026/LIPIcs.CSL.2026.38/LIPIcs.CSL.2026.38.pdf){: .button} [slides](assets/slides/models_for_axiomatic_type_theory_slides.pdf){: .button} [cite](assets/bibtex/the_biequivalence_of_path_categories_and_axiomatic_martin_loef_type_theories.txt){: .button} \
     We prove an internal language theorem: models of axiomatic \(=\)-types, and intensional \(1,\Sigma\) are biequivalent to certain path categories, while adding axiomatic \(\Pi\) yields dependent homotopy exponents.
     In addition, we prove a coherence theorem, and define a more modular notion.
 - **[Conservativity of Type Theory over Higher-order Arithmetic](https://arxiv.org/abs/2308.15288).** \
-    [LIPIcs, Volume 288, CSL 2024](https://doi.org/10.4230/LIPIcs.CSL.2024.44). \
+    [CSL 2024](https://doi.org/10.4230/LIPIcs.CSL.2024.44).
     Coauthor: Benno van den Berg. \
     [paper](https://drops.dagstuhl.de/storage/00lipics/lipics-vol288-csl2024/LIPIcs.CSL.2024.44/LIPIcs.CSL.2024.44.pdf){: .button} [slides](assets/slides/conservativity_of_type_theory_over_higher_order_arithmetic_slides.pdf){: .button} [cite](assets/bibtex/conservativity_of_type_theory_over_higher_order_arithmetic.txt){: .button} \
     We prove conservativity of impredicative type theory over Higher-order Heyting Arithmetic.
@@ -37,12 +38,12 @@ layout: page
 # Theses
 
 - **[De Jongh's Theorem for Type Theory](https://eprints.illc.uva.nl/id/eprint/2229/1/MoL-2022-27.text.pdf).** \
-    MSc Thesis, *University of Amsterdam*, 2022. \
+    MSc Thesis, *University of Amsterdam*, 2022.
     Supervisor: Benno van den Berg. \
     [thesis](https://eprints.illc.uva.nl/id/eprint/2229/1/MoL-2022-27.text.pdf){: .button} [slides](assets/slides/de_jonghs_theorem_for_type_theory_slides.pdf){: .button} [cite](assets/bibtex/de_jonghs_theorem_for_type_theory.txt){: .button} \
     We prove the conservativity of Second-order Propositional Lambda Calculus over Second-order Heyting Arithmetic, and lift De Jongh's theorem to type theory: the only propositional formulas that are globally valid are the intuitionistic theorems.
 - **[M-types and Bisimulation](https://theses.liacs.nl/pdf/2019-2020-OttenDD.pdf).** \
-    BSc Thesis, *Leiden University*, 2020. \
+    BSc Thesis, *Leiden University*, 2020.
     Supervisors: Henning Basold, Peter Bruin. \
     [thesis](https://theses.liacs.nl/pdf/2019-2020-OttenDD.pdf){: .button} [slides](assets/slides/m_types_and_bisimulation_slides.pdf){: .button} [cite](assets/bibtex/m_types_and_bisimulation.txt){: .button} \
     We consider 5 definitions for coinductive \(\rm M\)-types, and show how they compare.
